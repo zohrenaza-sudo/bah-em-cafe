@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bahçem Cafe Menü</title>
+  <meta name="description" content="Bahçem Cafe QR Menü - Tüm lezzetlerimiz tek dokunuşla elinizde!" />
+  <style>
+    :root{
+      --bg:#fdfaf5;
+      --card:#fffdf8;
+      --accent:#8b6b47;      /* sıcak kahve tonu */
+      --text:#2d2a26;
+      --muted:#7a736a;
+      --radius:14px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+      background-color:var(--bg);
+      color:var(--text);
+      padding:24px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{
+      max-width:900px;
+      width:100%;
+    }
+    header{
+      text-align:center;
+      margin-bottom:32px;
+    }
+    .logo{
+      font-size:42px;
+      font-weight:700;
+      color:var(--accent);
+      margin-bottom:6px;
+    }
+    .subtitle{
+      color:var(--muted);
+      font-size:14px;
+    }
+    .search-box{
+      margin:20px auto;
+      display:flex;
+      justify-content:center;
+    }
+    .search-box input{
+      width:80%;
+      max-width:400px;
+      padding:10px 14px;
+      border:1px solid #e0dcd6;
+      border-radius:999px;
+      font-size:14px;
+      outline:none;
+      transition:all .2s;
+      background:#fff;
+    }
+    .search-box input:focus{
+      border-color:var(--accent);
+      box-shadow:0 0 0 3px rgba(139,107,71,0.15);
+    }
+    .category{
+      font-size:18px;
+      font-weight:600;
+      color:var(--accent);
+      margin:30px 0 12px;
+      border-bottom:1px solid #e4ded5;
+      display:inline-block;
+      padding-bottom:4px;
+    }
+    .menu-item{
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-start;
+      background:var(--card);
+      padding:14px 18px;
+      border-radius:var(--radius);
+      margin-bottom:10px;
+      box-shadow:0 2px 6px rgba(0,0,0,0.06);
+      transition:all .2s;
+    }
+    .menu-item:hover{
+      transform:translateY(-2px);
+      box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    }
+    .item-left{
+      max-width:75%;
+    }
+    .item-name{
+      font-weight:600;
+      margin-bottom:4px;
+    }
+    .item-desc{
+      font-size:13px;
+      color:var(--muted);
+    }
+    .item-price{
+      font-weight:600;
+      color:var(--accent);
+      font-size:15px;
+    }
+    footer{
+      text-align:center;
+      font-size:13px;
+      color:var(--muted);
+      margin-top:40px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Bahçem Cafe</div>
+      <div class="subtitle">Lezzet dolu QR Menü</div>
+    </header>
+
+    <div class="search-box">
+      <input id="searchInput" type="text" placeholder="Menüde ara... (örnek: kahve, pizza)">
+    </div>
+
+    <main id="menuList">
+
+      <div class="category">🍪 Kurabiye</div>
+      <div class="menu-item">
+        <div class="item-left">
+          <div class="item-name">Fındıklı Kurabiye</div>
+          <div class="item-desc">Ev yapımı kıtır lezzet.</div>
+        </div>
+        <div class="item-price">12₺</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-left">
+          <div class="item-name">Çikolatalı Kurabiye</div>
+          <div class="item-desc">Taze pişmiş, içi yumuşak.</div>
+        </div>
+        <div class="item-price">14₺</div>
+      </div>
+
+      <div class="category">🍽️ Ramazan Menüleri (Rezervasyonlu)</div>
+      <div class="menu-item">
+        <div class="item-left">
+          <div class="item-name">İftar Menü A (4 Kişi)</div>
+          <div class="item-desc">Çorba, ana yemek, tatlı ve içecek.</div>
+        </div>
+        <div class="item-price">Kişi Başı 75₺</div>
+      </div>
+
+      <div class="category">🍕 Pizza</div>
+      <div class="menu-item">
+        <div class="item-left">
+          <div class="item-name">Margherita</div>
+          <div class="item-desc">Domates, mozzarella, fesleğen.</div>
+        </div>
+        <div class="item-price">45₺</div>
+      </div>
+
+      <div class="category">🍔 Hamburger</div>
+      <div class="menu-item">
+        <div class="item-left">
+          <div class="item-name">Klasik Hamburger</div>
+          <div class="item-desc">200g dana eti, marul, domates.</div>
+        </div>
+        <div class="item-price">52₺</div>
+      </div>
+
+      <div class="category">☕ Kahveler</div>
+      <div class="menu-item">
+        <div class="item-left">
+          <div class="item-name">Türk Kahvesi</div>
+          <div class="item-desc">Cezvede taze pişirilir.</div>
+        </div>
+        <div class="item-price">14₺</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-left">
+          <div class="item-name">Filtre Kahve</div>
+          <div class="item-desc">Taze öğütülmüş çekirdekten.</div>
+        </div>
+        <div class="item-price">22₺</div>
+      </div>
+
+    </main>
+
+    <footer>© 2025 Bahçem Cafe — Afiyet olsun 💛</footer>
+  </div>
+
+  <script>
+    // Basit arama filtresi
+    const searchInput = document.getElementById("searchInput");
+    const menuList = document.getElementById("menuList");
+    searchInput.addEventListener("input", () => {
+      const q = searchInput.value.toLowerCase();
+      document.querySelectorAll(".menu-item").forEach(item => {
+        const text = item.innerText.toLowerCase();
+        item.style.display = text.includes(q) ? "flex" : "none";
+      });
+    });
+  </script>
+</body>
+</html>
